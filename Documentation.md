@@ -31,8 +31,7 @@ The show combines mystery, drama, science fiction, survival, and adventure.
 
 The dataset was created using publicly available transcript pages from fan transcript archives and wiki sources for Lost.
 
-Lostpedia transcript pages
-Fandom transcript pages
+[Lost transcript pages](https://lostpedia.fandom.com/wiki/Portal:Transcripts)
 
 Each transcript was processed into CSV files, one per episode.
 
