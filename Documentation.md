@@ -99,7 +99,7 @@ Looking at the Character Language Explorer, we can start to infer relationships 
 
 Overall, these conclusions should be taken with a grain of salt. Without having seen the show, I can’t verify the narrative context behind these patterns. The tool is excellent for identifying surface‑level trends and making data‑driven assumptions, but deeper thematic or emotional insights would require additional context that isn’t easily captured without watching Lost.
 
-### **Process - Yuru**
+### **Process**
 
 #### Libraries
 
@@ -140,8 +140,7 @@ Viz-Project-3/
 - Direct Access: Open [this page](https://crazyracketsmash.github.io/Viz-Project-3/index.html)
 - Local Execution:
   1. Clone the repo from [Github](https://github.com/CrazyRacketSmash/Viz-Project-3)
-  2. Execute `python scripts/pythonBuildChecker.py` for preparing data
-     Expected prepared files:
+  2. Execute `python scripts/pythonBuildChecker.py` for preparing data. Expected prepared files:
      - data/master_all_seasons.csv
      - data/act_character_dataset.csv
      - per-episode files like data/transcript-s1e01.csv
@@ -166,3 +165,11 @@ In collaboration with GitHub Copilot, I helped build the base website that integ
 My primary contribution to the project was the Character Language Explorer feature, which allows the user to view individual character language in the for of bar charts and a word cloud.  I had the script clear out stop words so that the words collected in the visualization were more substantial and important.  
 
 I also contributed to the documentation (which is fairly evenly split between the four of us) and recorded the demo video.
+
+#### Yu Jou
+
+I contributed to both the data pipeline and interactive feature development of this project.
+
+On the preprocessing side, I set up the initial transcript data pipeline, including script collection and filtering utilities, plus repository setup updates. This established the base workflow for generating clean episode-level data files used by the visualizations.
+
+On the visualization side, I implemented the word-search module with interactive visual outputs, including a line chart (mentions over episodes) and a bar chart (top speakers for the searched term).
