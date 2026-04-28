@@ -39,11 +39,8 @@ Each transcript was processed into CSV files, one per episode.
 Example:
 
 season,episode,character,sentence
-
 1,1,JACK,We have to go back.
-
 1,1,KATE,What happened?
-
 1,1,LOCKE,Don't tell me what I can't do.
 
 All episode files were merged into one master dataset.
