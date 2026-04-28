@@ -17,7 +17,7 @@ Lost was streamed on ABC from 2004 to 2010 and ran for 6 seasons with 121 episod
 
 
 
-### **Visualization Components**
+### **Visualization Components - Sam**
 
 
 
@@ -33,7 +33,7 @@ Lost was streamed on ABC from 2004 to 2010 and ran for 6 seasons with 121 episod
 
 
 
-### **Demo Video**
+### **Demo Video - Sam**
 
 
 
