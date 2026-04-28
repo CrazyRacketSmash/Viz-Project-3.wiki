@@ -101,7 +101,51 @@ Overall, these conclusions should be taken with a grain of salt. Without having 
 
 ### **Process - Yuru**
 
+#### Libraries
 
+- D3.js (v7): Core visualization library for all interactive charts (character importance bar chart, act timeline, text explorer bars/word cloud, and word-frequency search views).
+- Python preprocessing stack:
+  - `requests `for transcript scraping
+  - `pandas `for dataset merging
+
+#### Structure
+
+```
+Viz-Project-3/
+├─ index.html                       # Main interactive visualization app
+├─ about.html                       # Project/show context page
+├─ style.css                        # Global styling + responsive layout
+├─ script.js                        # Main app logic (all D3 views/interactions)
+├─ data/
+│  ├─ master_all_seasons.csv        # Line-level dialogue dataset
+│  ├─ act_character_dataset.csv     # Act-level co-appearance dataset
+│  └─ transcript-s*e*.csv           # Per-episode transcript extracts
+├─ character info/
+│  └─ *.json                        # Character metadata files
+├─ img/
+│  ├─ character/*.webp
+│  └─ other/*                       # Header/icon assets
+└─ scripts/
+   ├─ collectScript.py              # Fetches transcript content for a single page (sections/acts) from the Lostpedia API and extracts paragraph text
+   ├─ collectAllPages.py            # Collects the full season/episode transcript page list and URLs from Portal:Transcripts
+   ├─ filterTranscripts.py          # Parses dialogue lines (Character: sentence), cleans noise, and writes per-episode transcript-sXeYY.csv files
+   ├─ combineToMasterData.py        # Merges all transcript-s*e*.csv files into master_all_seasons.csv
+   ├─ buildActCharacterDataset.py   # Builds act-level character co-appearance data and outputs act_character_dataset.csv
+   └─ pythonBuildChecker.py         # Validates Python dependencies and required data files; can trigger preprocessing scripts to rebuild missing outputs
+
+```
+
+#### How to Access & Run
+
+- Direct Access: Open [this page](https://crazyracketsmash.github.io/Viz-Project-3/index.html)
+- Local Execution:
+  1. Clone the repo from [Github](https://github.com/CrazyRacketSmash/Viz-Project-3)
+  2. Execute `python scripts/pythonBuildChecker.py` for preparing data
+     Expected prepared files:
+     - data/master_all_seasons.csv
+     - data/act_character_dataset.csv
+     - per-episode files like data/transcript-s1e01.csv
+  3. Run it with any local server
 
 ### **Demo Video**
 [Demo Video](https://drive.google.com/file/d/1zS_e3rl_K7DpydnSrt7X8A3RHEnfptR_/view?usp=sharing)
