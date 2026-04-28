@@ -116,3 +116,9 @@ Throughout this project, I was responsible for a variety of tasks across both de
 I also wrote a Python script that scraped the wiki and generated a dataset identifying which characters appear in each episode and which acts they participate in. Alongside that, I built an additional Python script that checked whether the user had all required libraries installed and automatically generated the dataset if it wasn’t already present. This script has since become redundant as we work on a server‑side solution for dataset generation.
 
 In collaboration with GitHub Copilot, I helped build the base website that integrates all of our visualizations into a single, cohesive environment. Finally, I spent time fixing various small bugs in charts and components to ensure everything worked smoothly.
+
+#### Sam: 
+
+My primary contribution to the project was the Character Language Explorer feature, which allows the user to view individual character language in the for of bar charts and a word cloud.  I had the script clear out stop words so that the words collected in the visualization were more substantial and important.  
+
+I also contributed to the documentation (which is fairly evenly split between the four of us) and recorded the demo video.
