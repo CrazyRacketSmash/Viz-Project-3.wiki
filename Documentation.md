@@ -1,6 +1,6 @@
 ### **Motivation**
 
-We picked _Lost _because it contains many recurring characters, multiple story arcs, and relationships across 6 seasons.
+We picked _Lost_ because it contains many recurring characters, multiple story arcs, and relationships across 6 seasons.
 
 This applciation was created to help users explore _Lost_ through interactive visualizations built from episode transcripts. Instead of manually reading scripts, users can quickly discover:
 
