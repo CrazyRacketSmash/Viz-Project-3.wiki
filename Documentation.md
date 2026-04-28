@@ -27,7 +27,7 @@ Major characters include:
 The show combines mystery, drama, science fiction, survival, and adventure.
 
 
-### **Data - Leo**
+### **Data**
 
 The dataset was created using publicly available transcript pages from fan transcript archives and wiki sources for Lost.
 
