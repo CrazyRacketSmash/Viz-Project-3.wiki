@@ -35,15 +35,15 @@ The show combines mystery, drama, science fiction, survival, and adventure.
 
 
 
-### **Design Sketches**
+### **Design Sketches - Leo**
 
 
 
-### **Discoveries**
+### **Discoveries - Dylan**
 
 
 
-### **Process**
+### **Process - Yuru**
 
 
 
