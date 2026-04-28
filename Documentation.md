@@ -90,3 +90,11 @@ Overall, these conclusions should be taken with a grain of salt. Without having 
 
 
 ### **Who did what?**
+
+#### Dylan:
+
+Throughout this project, I was responsible for a variety of tasks across both development and data preparation. One of my main contributions was the creation of the timeline view, including its overall style, layout, and the full set of dropdown controls that allow users to explore the data interactively.
+
+I also wrote a Python script that scraped the wiki and generated a dataset identifying which characters appear in each episode and which acts they participate in. Alongside that, I built an additional Python script that checked whether the user had all required libraries installed and automatically generated the dataset if it wasn’t already present. This script has since become redundant as we work on a server‑side solution for dataset generation.
+
+In collaboration with GitHub Copilot, I helped build the base website that integrates all of our visualizations into a single, cohesive environment. Finally, I spent time fixing various small bugs in charts and components to ensure everything worked smoothly.
