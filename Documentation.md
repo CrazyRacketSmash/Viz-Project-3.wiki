@@ -62,6 +62,24 @@ Processing scripts used examples:
 - buildActCharacterDataset.py
 
 ### **Visualization Components - Sam**
+#### Overall Character Importance/Lines Spoken
+This visualization shows a bar chart of the number of lines spoken by the main characters.  It can be sorted by individual season or the whole show, and allows the user to see which characters speak the most and have higher impact on the plot.  By hovering over the bars, the user can also see the specific number of lines spoken by that character, as well as the number of episodes they appear in.
+<img width="1484" height="1098" alt="image" src="https://github.com/user-attachments/assets/05b907cc-912f-47e1-b83c-d11b18114386" />
+
+
+
+#### Timeline of Character Lines
+This component shows which characters appear in scenes together over the course of the entire show.  The data can be sorted by season, then further divided into first half/second half or by individual episode.  The chart will read a flat line for a character that is not in a scene at a given time, then it will spike/move to another character's line when they appear together, which approximates showing who is with who for the duration of the show.
+<img width="1499" height="1141" alt="image" src="https://github.com/user-attachments/assets/726bd333-7a23-4452-8347-9c8c1156b732" />
+
+#### Individual Character Language
+This section provides more insight into what each characters says commonly.  The data can be sorted by a selected character, then by either the whole show or an individual season.  There is a little info on who the character is as well as some qualities about them, and then there are some visualizations.  There are bar charts showing commonly used words or phrases (roughly), and a word cloud that shows the most used words visually, with the biggest words being the most frequent.
+<img width="1241" height="1215" alt="image" src="https://github.com/user-attachments/assets/7bc440b4-8ee6-4407-b365-30c20317384f" />
+
+#### Word Frequency Search
+The last section allows the user to search for specific words and see how often that word is said in the dialogue of the show, who says it, and when it gets said.  This allows the user to go into more depth for specific words to see them side by side, which can't quite be accomplished with the other components.
+<img width="1664" height="1028" alt="image" src="https://github.com/user-attachments/assets/92f44a0e-7c69-4753-82a6-ea6bb2a305aa" />
+
 
 
 
