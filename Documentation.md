@@ -61,7 +61,7 @@ Processing scripts used examples:
 - Combine_csv.py
 - buildActCharacterDataset.py
 
-### **Visualization Components - Sam**
+### **Visualization Components**
 #### Overall Character Importance/Lines Spoken
 This visualization shows a bar chart of the number of lines spoken by the main characters.  It can be sorted by individual season or the whole show, and allows the user to see which characters speak the most and have higher impact on the plot.  By hovering over the bars, the user can also see the specific number of lines spoken by that character, as well as the number of episodes they appear in.
 <img width="1484" height="1098" alt="image" src="https://github.com/user-attachments/assets/05b907cc-912f-47e1-b83c-d11b18114386" />
@@ -87,7 +87,7 @@ The last section allows the user to search for specific words and see how often 
 
 
 
-### **Discoveries - Dylan**
+### **Discoveries**
 
 Given the size of the dataset and the length of Lost, I have to make a few assumptions. I haven’t seen the show myself, though I’m aware that the timeline includes many flashbacks. Because of that, everything here is based strictly on observable data patterns rather than narrative knowledge. If any long‑time fans notice inaccuracies, I hope they’ll forgive the limitations of a data‑only perspective.
 
@@ -103,7 +103,7 @@ Overall, these conclusions should be taken with a grain of salt. Without having 
 
 
 
-### **Demo Video - Sam**
+### **Demo Video**
 
 
 
