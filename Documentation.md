@@ -109,7 +109,7 @@ Overall, these conclusions should be taken with a grain of salt. Without having 
 
 ### **Who did what?**
 
-#### Dylan:
+#### Dylan
 
 Throughout this project, I was responsible for a variety of tasks across both development and data preparation. One of my main contributions was the creation of the timeline view, including its overall style, layout, and the full set of dropdown controls that allow users to explore the data interactively.
 
@@ -117,7 +117,7 @@ I also wrote a Python script that scraped the wiki and generated a dataset ident
 
 In collaboration with GitHub Copilot, I helped build the base website that integrates all of our visualizations into a single, cohesive environment. Finally, I spent time fixing various small bugs in charts and components to ensure everything worked smoothly.
 
-#### Sam: 
+#### Sam
 
 My primary contribution to the project was the Character Language Explorer feature, which allows the user to view individual character language in the for of bar charts and a word cloud.  I had the script clear out stop words so that the words collected in the visualization were more substantial and important.  
 
