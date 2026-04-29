@@ -83,8 +83,9 @@ The last section allows the user to search for specific words and see how often 
 
 
 
-### **Design Sketches - Leo**
+### **Design Sketches**
 
+<img width="619" height="463" alt="image" src="https://github.com/user-attachments/assets/fd9a60e7-a42e-4c3b-9920-40377ba3f17c" />
 
 
 ### **Discoveries**
