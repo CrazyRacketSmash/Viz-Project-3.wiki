@@ -86,6 +86,7 @@ The last section allows the user to search for specific words and see how often 
 ### **Design Sketches**
 
 <img width="619" height="463" alt="image" src="https://github.com/user-attachments/assets/fd9a60e7-a42e-4c3b-9920-40377ba3f17c" />
+<img width="673" height="382" alt="image" src="https://github.com/user-attachments/assets/3ed1270f-7757-4b3b-9fe6-db5a1cdb7362" />
 
 
 ### **Discoveries**
