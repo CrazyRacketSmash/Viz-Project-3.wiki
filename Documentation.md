@@ -173,3 +173,13 @@ I contributed to both the data pipeline and interactive feature development of t
 On the preprocessing side, I set up the initial transcript data pipeline, including script collection and filtering utilities, plus repository setup updates. This established the base workflow for generating clean episode-level data files used by the visualizations.
 
 On the visualization side, I implemented the word-search module with interactive visual outputs, including a line chart (mentions over episodes) and a bar chart (top speakers for the searched term).
+
+#### Huy
+
+I was contributing to the development of level 1 which is Character Importance Analysis where I: 
+Built the interactive bar chart visualization showing character line counts
+implemented season filtering to compare all seasons versus selected seasons
+Added tooltip interactions displaying character names, number of spoken lines, and episode appearances.
+
+I also improved level 4 hover usability, making tooltip interactions easier and more responsive during word-search exploration.
+
