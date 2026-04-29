@@ -87,7 +87,7 @@ The last section allows the user to search for specific words and see how often 
 
 <img width="619" height="463" alt="image" src="https://github.com/user-attachments/assets/fd9a60e7-a42e-4c3b-9920-40377ba3f17c" />
 <img width="673" height="382" alt="image" src="https://github.com/user-attachments/assets/3ed1270f-7757-4b3b-9fe6-db5a1cdb7362" />
-
+<img width="968" height="526" alt="image" src="https://github.com/user-attachments/assets/5d4b70cb-c2bb-4132-9b3d-147c2de1a81f" />
 
 ### **Discoveries**
 
@@ -179,9 +179,9 @@ On the visualization side, I implemented the word-search module with interactive
 #### Huy
 
 I was contributing to the development of level 1 which is Character Importance Analysis where I: 
-Built the interactive bar chart visualization showing character line counts
-implemented season filtering to compare all seasons versus selected seasons
-Added tooltip interactions displaying character names, number of spoken lines, and episode appearances.
+* Built the interactive bar chart visualization showing character line counts
+* implemented season filtering to compare all seasons versus selected seasons
+* Added tooltip interactions displaying character names, number of spoken lines, and episode appearances.
 
-I also improved level 4 hover usability, making tooltip interactions easier and more responsive during word-search exploration.
+I also helped improved level 4 hover usability, making tooltip interactions easier and more responsive during word-search exploration.
 
